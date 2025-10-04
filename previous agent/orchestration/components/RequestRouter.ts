@@ -141,7 +141,7 @@ export class RequestRouter {
 
     try {
       const classification = await classifyContentPrompt({ content: request.content });
-      return classification?.contentType || 'unknown';
+      return classification?.output?.contentType ?? 'unknown';
     } catch (error) {
       console.error("Content classification failed, defaulting to 'unknown'.", error);
       return 'unknown';

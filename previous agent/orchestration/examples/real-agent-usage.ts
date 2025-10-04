@@ -261,12 +261,3 @@ export async function runAllRealAgentExamples() {
 }
 
 // Export individual examples for selective execution
-export {
-  basicVerificationExample,
-  socialMediaVerificationExample,
-  multilingualVerificationExample,
-  educationalContentVerificationExample,
-  systemMonitoringExample,
-  eventMonitoringExample,
-  batchProcessingExample
-};
